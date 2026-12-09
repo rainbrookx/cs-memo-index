@@ -41,7 +41,6 @@ https://bitcoin-on-nodejs.ebookchain.org/2-Node.js入门指南/3-Nodejs让后台
 ## UI
 
 - Mint UI
-- WeUI
 - [iView UI | View UI](https://www.iviewui.com)
 - [vant UI](https://vant-ui.github.io/vant/#/zh-CN) 适用于 Vue3 开发移动端
 - Vant Weapp
@@ -55,7 +54,6 @@ https://bitcoin-on-nodejs.ebookchain.org/2-Node.js入门指南/3-Nodejs让后台
 - antd
 - Material-UI
 - vuetify
-- Ant Design
 - Framework7
 - BalmUI
 - Wave UI
@@ -68,6 +66,35 @@ https://bitcoin-on-nodejs.ebookchain.org/2-Node.js入门指南/3-Nodejs让后台
 - B-JUI (Best jQuery UI)
 - Lulu UI
 - [推荐10个最受欢迎的 Vue.js UI 库](https://segmentfault.com/a/1190000044633126)
+
+### 腾讯维护的 UI 库
+
+- WeUI：微信小程序官方维护
+- TDesign：腾讯大前端联盟维护（通用 B 端 PC、多端小程序、移动端 H5）
+- QMUI：QQ 邮箱团队
+- BKUI：蓝鲸 MagicBox，腾讯云蓝鲸团队，PC B 端
+- 其他相关：Hippy、Omi、Kbone、wepy
+
+### 阿里巴巴维护的 UI 库
+
+- Ant Design
+- Fusion Design
+- Ding Design
+
+### 字节跳动维护的 UI 库
+
+- Arco Design
+- Semi Design
+
+### 其他大厂维护
+
+- DevUI Design：华为云
+- NutUI：京东零售
+- YonDesign（Tinper）：用友
+- Material Design：Google
+- Chakra UI
+- Naive UI
+- View UI（iView）
 
 ## 打包工具
 
