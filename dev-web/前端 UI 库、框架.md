@@ -122,11 +122,11 @@ https://bitcoin-on-nodejs.ebookchain.org/2-Node.js入门指南/3-Nodejs让后台
 - Node.js
 - Vue.js
 - React.js
-- AngularJS、Angular
-- Svelte
-- Preact
+- AngularJS、Angular：大型企业项目
+- Svelte：轻量、编译型
+- Preact：React 轻量替代
 - Inferno
-- Solid.js
+- Solid.js：高性能响应式
 - EmberJS
 - ExpressJS：用 JavaScript 做后端语言
 - NestJS：后端

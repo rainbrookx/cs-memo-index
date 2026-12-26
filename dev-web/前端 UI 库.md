@@ -7,6 +7,7 @@
 - Windi CSS
 - Layui
 - Element UI / - Element Plus
+- shadcn/ui：<https://ui.shadcn.com/>
 
 ## 树
 
